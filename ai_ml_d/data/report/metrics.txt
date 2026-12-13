@@ -1,0 +1,39 @@
+============================================================
+file: [유캔스튜디오_DANCE_TUTORIAL]_ILLIT_아일릿_-_IT’S_ME_잇츠미_(Dance_Mirrored_Mode)_거울모드_안무
+frames: 1389
+fps: 60.0000
+duration_s: 23.1500
+detected_frames: 1389
+missing_frames_inside_range: 2
+mean_visibility_all: 0.8617
+mean_visibility_lower_body: 0.6949
+frames_low_visibility_feet(<0.5): 207
+raw_lowest_foot_mean_m: -0.7819
+raw_lowest_foot_std_m: 0.0618
+raw_lowest_foot_range_m: 0.7575
+target_lowest_foot_max_m: 0.0000
+target_pelvis_height_mean_m: 0.7841
+target_pelvis_height_std_m: 0.0619
+clamped_ratio_all_joints: 0.0025
+clamped_ratio_L_ankle: 0.0007
+clamped_ratio_R_ankle: 0.0000
+clamped_ratio_L_heel: 0.0468
+clamped_ratio_R_heel: 0.0302
+jitter_raw: 98.7999
+jitter_y_raw: 28.7840
+jitter_target: 106.3271
+jitter_y_target: 39.9680
+jitter_smooth: 27.6878
+jitter_y_smooth: 12.1430
+bone_std_cm[L upper arm]_raw: 3.6364
+bone_std_cm[L upper arm]_target: 3.6364
+bone_std_cm[L upper arm]_smooth: 3.6579
+bone_std_cm[L forearm]_raw: 4.0481
+bone_std_cm[L forearm]_target: 4.0481
+bone_std_cm[L forearm]_smooth: 4.0967
+bone_std_cm[L thigh]_raw: 1.8593
+bone_std_cm[L thigh]_target: 1.8593
+bone_std_cm[L thigh]_smooth: 1.9202
+bone_std_cm[L shin]_raw: 1.9015
+bone_std_cm[L shin]_target: 1.9015
+bone_std_cm[L shin]_smooth: 1.8878
